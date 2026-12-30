@@ -1,1 +1,8 @@
-{ "version": "6.89", "download_url": "https://github.com/spsoftware-hub/bbdm-data/releases/latest/download/BBDM-Setup.exe" }
+{
+  "version": "6.90",
+  "download_url": "https://github.com/spsoftware-hub/bbdm-data/releases/latest/download/BBDM-Setup.exe",
+  "installer": "BBDM-Setup.exe",
+  "size": 52226048,
+  "sha256": "99312aa6557edff35e938a15ae1a4910a87cd0218a0fb479b6f8b1663b059d15",
+  "signature": "07371e544218cf65503104fed4470ddb5b37fca77d119b1da2e457d98d5d623f194b8e87688f342382ff0e14287dc8d8b2c116d586953b2d00e6d543d311720c"
+}
